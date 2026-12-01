@@ -1,0 +1,11 @@
+{
+  "n": 25,
+  "largura": 1000,
+  "altura": 650,
+  "raio_min": 12.0,
+  "raio_max": 30.0,
+  "vel_media": 180.0,
+  "dt": 0.005,
+  "passos_por_quadro": 4,
+  "fps": 60
+}
